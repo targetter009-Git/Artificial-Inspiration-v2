@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>資料 | 人工インスピレーション</title>
+  <style>
+    body {
+      font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+      background-color: #fafaf8;
+      color: #222;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px;
+      line-height: 1.8;
+    }
+    a.back {
+      color: #666;
+      text-decoration: none;
+      font-size: 0.9em;
+    }
+    h1 {
+      font-size: 1.6em;
+      margin-top: 24px;
+      letter-spacing: 0.05em;
+    }
+    ul#list {
+      list-style: none;
+      padding: 0;
+      margin-top: 32px;
+    }
+    ul#list li {
+      border-bottom: 1px solid #ddd;
+    }
+    ul#list a {
+      display: block;
+      padding: 14px 4px;
+      color: #333;
+      text-decoration: none;
+    }
+    ul#list a:hover {
+      background-color: #f0eee9;
+    }
+    #empty {
+      color: #999;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+
+  <a class="back" href="../">← トップへ戻る</a>
+  <h1>資料 / Documents</h1>
+
+  <ul id="list"></ul>
+  <p id="empty" style="display:none;">まだ資料が登録されていません。</p>
+
+  <script>
+    fetch('data.json')
+      .then(res => res.json())
+      .then(files => {
+        const list = document.getElementById('list');
+        const empty = document.getElementById('empty');
+        if (!files || files.length === 0) {
+          empty.style.display = 'block';
+          return;
+        }
+        files.forEach(name => {
+          const li = document.createElement('li');
+          const a = document.createElement('a');
+          a.href = name;
+          a.textContent = name;
+          li.appendChild(a);
+          list.appendChild(li);
+        });
+      })
+      .catch(() => {
+        document.getElementById('empty').style.display = 'block';
+      });
+  </script>
+
+</body>
+</html>
