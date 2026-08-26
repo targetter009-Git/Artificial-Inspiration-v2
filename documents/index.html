@@ -1,83 +1,69 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>資料 | 人工インスピレーション</title>
+  <title>資料ギャラリー | Artificial Inspiration</title>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
   <style>
     body {
       font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
-      background-color: #fafaf8;
+      background-color: #f7f5f2;
       color: #222;
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 48px 24px;
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
       line-height: 1.8;
     }
-    a.back {
-      color: #666;
-      text-decoration: none;
-      font-size: 0.9em;
-    }
+
     h1 {
-      font-size: 1.6em;
-      margin-top: 24px;
-      letter-spacing: 0.05em;
+      text-align: center;
+      margin-bottom: 24px;
     }
-    ul#list {
-      list-style: none;
-      padding: 0;
-      margin-top: 32px;
-    }
-    ul#list li {
-      border-bottom: 1px solid #ddd;
-    }
-    ul#list a {
+
+    .doc-list a {
       display: block;
-      padding: 14px 4px;
-      color: #333;
+      padding: 12px;
+      margin-bottom: 10px;
+      background: #fff;
+      border-radius: 6px;
       text-decoration: none;
+      color: #333;
+      border: 1px solid #ddd;
     }
-    ul#list a:hover {
-      background-color: #f0eee9;
-    }
-    #empty {
-      color: #999;
-      margin-top: 32px;
+
+    #content {
+      margin-top: 40px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 6px;
+      border: 1px solid #ddd;
     }
   </style>
 </head>
+
 <body>
+  <h1>資料ギャラリー</h1>
 
-  <a class="back" href="../">← トップへ戻る</a>
-  <h1>資料 / Documents</h1>
+  <div class="doc-list">
+    <a href="#" onclick="loadMD('Google-AIとの会話0⃣.md')">Google-AIとの会話0⃣.md</a>
+    <a href="#" onclick="loadMD('Google-AIとの会話1⃣.md')">Google-AIとの会話1⃣.md</a>
+    <a href="#" onclick="loadMD('Google-AIとの会話2⃣.md')">Google-AIとの会話2⃣.md</a>
+    <a href="#" onclick="loadMD('Google-AIとの会話3⃣.md')">Google-AIとの会話3⃣.md</a>
+  </div>
 
-  <ul id="list"></ul>
-  <p id="empty" style="display:none;">まだ資料が登録されていません。</p>
+  <div id="content">← ここに md が表示されます</div>
 
   <script>
-    fetch('data.json')
-      .then(res => res.json())
-      .then(files => {
-        const list = document.getElementById('list');
-        const empty = document.getElementById('empty');
-        if (!files || files.length === 0) {
-          empty.style.display = 'block';
-          return;
-        }
-        files.forEach(name => {
-          const li = document.createElement('li');
-          const a = document.createElement('a');
-          a.href = name;
-          a.textContent = name;
-          li.appendChild(a);
-          list.appendChild(li);
+    function loadMD(file) {
+      fetch(file)
+        .then(res => res.text())
+        .then(text => {
+          document.getElementById('content').innerHTML = marked.parse(text);
         });
-      })
-      .catch(() => {
-        document.getElementById('empty').style.display = 'block';
-      });
+    }
   </script>
-
 </body>
+
 </html>
