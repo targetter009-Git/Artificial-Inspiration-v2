@@ -3,23 +3,22 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>資料ギャラリー | Artificial Inspiration</title>
+  <title>資料ギャラリー</title>
+
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
   <style>
     body {
-      font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
-      background-color: #f7f5f2;
-      color: #222;
+      font-family: "Hiragino Sans", "Yu Mincho", serif;
+      background: #f7f5f2;
+      padding: 40px;
       max-width: 900px;
       margin: auto;
-      padding: 40px 20px;
-      line-height: 1.8;
     }
 
     h1 {
       text-align: center;
-      margin-bottom: 24px;
+      margin-bottom: 30px;
     }
 
     .doc-list a {
@@ -44,16 +43,20 @@
 </head>
 
 <body>
+
   <h1>資料ギャラリー</h1>
 
   <div class="doc-list">
-    <a href="#" onclick="loadMD('Google-AIとの会話0⃣.md')">Google-AIとの会話0⃣.md</a>
-    <a href="#" onclick="loadMD('Google-AIとの会話1⃣.md')">Google-AIとの会話1⃣.md</a>
-    <a href="#" onclick="loadMD('Google-AIとの会話2⃣.md')">Google-AIとの会話2⃣.md</a>
-    <a href="#" onclick="loadMD('Google-AIとの会話3⃣.md')">Google-AIとの会話3⃣.md</a>
+    <!-- ここに md の一覧を追加 -->
+    <a href="#" onclick="loadMD('Copilot-AIとの対話0⃣.md')">Copilot-AIとの対話0⃣.md</a>
+    <a href="#" onclick="loadMD('Copilot-AIとの対話1⃣.md')">Copilot-AIとの対話1⃣.md</a>
+    <!-- 
+    <a href="#" onclick="loadMD('Copilot-AIとの対話2⃣.md')">Copilot-AIとの対話2⃣.md</a>
+    <a href="#" onclick="loadMD('Copilot-AIとの対話3⃣.md')">Copilot-AIとの対話3⃣.md</a>
+    -->
   </div>
 
-  <div id="content">← ここに md が表示されます</div>
+  <div id="content">← ここに md が HTML に変換されて表示されます</div>
 
   <script>
     function loadMD(file) {
@@ -64,6 +67,9 @@
         });
     }
   </script>
+
+  <a href="../">← トップページへ戻る</a>
+
 </body>
 
 </html>
