@@ -1,0 +1,72 @@
+/* ================================
+   夜の図書館テーマ：深い静けさとランプの光
+================================ */
+
+body {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+    background: #1f1e1c;
+    color: #e6e3dc;
+    margin: 0;
+    padding: 40px 20px;
+    line-height: 1.8;
+}
+
+/* タイトル（h1） */
+h1 {
+    text-align: center;
+    font-size: 28px;
+    color: #f0e9d8;
+    letter-spacing: 0.08em;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #5c4f3b;
+    padding-bottom: 10px;
+    text-shadow: 0 0 6px rgba(255, 255, 200, 0.2);
+}
+
+/* 小見出し（h2） */
+h2 {
+    font-size: 22px;
+    color: #dcd3c2;
+    margin-top: 25px;
+    border-left: 4px solid #6b5c48;
+    padding-left: 10px;
+}
+
+/* 段落 */
+p {
+    margin-top: 12px;
+}
+
+/* 吹き出し風ログ */
+.log {
+    background: rgba(255, 255, 255, 0.05);
+    border-left: 4px solid #6b5c48;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 6px;
+    backdrop-filter: blur(2px);
+}
+
+/* リンク */
+a {
+    color: #c7b89a;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    color: #e3d6b8;
+}
+
+/* 戻るボタン */
+.back {
+    display: block;
+    margin: 40px auto;
+    text-align: center;
+    padding: 10px 20px;
+    background: #3a332a;
+    border-radius: 8px;
+    width: 200px;
+    text-decoration: none;
+    color: #e6e3dc;
+}

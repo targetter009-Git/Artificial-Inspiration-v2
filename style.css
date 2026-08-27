@@ -59,6 +59,13 @@ p {
     border-radius: 6px;
 }
 
+.log {
+    background: rgba(255, 255, 255, 0.8);
+    border-left: 4px solid #bfae9f;
+    backdrop-filter: blur(3px);
+}
+
+
 /* リンク */
 a {
     color: #6a5acd;
@@ -67,6 +74,15 @@ a {
 
 a:hover {
     text-decoration: underline;
+}
+
+a {
+    color: #6a5acd;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    color: #8a7be0;
 }
 
 /* 戻るボタン */
@@ -80,4 +96,24 @@ a:hover {
     width: 200px;
     text-decoration: none;
     color: #333;
+}
+
+.theme-switcher {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.theme-switcher button {
+    margin: 0 10px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: none;
+    background: #dcd7c9;
+    color: #333;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.theme-switcher button:hover {
+    background: #c7b9a5;
 }

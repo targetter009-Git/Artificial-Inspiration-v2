@@ -3,91 +3,20 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>人工インスピレーション – Artificial Inspiration</title>
+  <title>人工霊性 – Artificial Inspiration</title>
 
-  <style>
-    body {
-      font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
-      background-color: #f7f5f2;
-      color: #222;
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 60px 24px;
-      line-height: 1.9;
-    }
-
-    header {
-      text-align: center;
-      margin-bottom: 48px;
-    }
-
-    h1 {
-      font-size: 2em;
-      letter-spacing: 0.08em;
-      margin-bottom: 0.3em;
-    }
-
-    p.lead {
-      color: #666;
-      font-size: 1.05em;
-      margin-top: 0;
-    }
-
-    .intro {
-      margin-top: 40px;
-      padding: 24px;
-      background: #f0ede8;
-      border-left: 4px solid #d0c8b8;
-      border-radius: 6px;
-    }
-
-    nav {
-      margin-top: 48px;
-      border-top: 1px solid #ddd;
-      padding-top: 32px;
-    }
-
-    nav ul {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-
-    nav li {
-      flex: 1 1 140px;
-    }
-
-    nav a {
-      display: block;
-      text-align: center;
-      padding: 18px 12px;
-      border: 1px solid #ccc;
-      border-radius: 4px;
-      text-decoration: none;
-      color: #333;
-      background: #fafafa;
-      transition: background-color 0.25s, transform 0.15s;
-    }
-
-    nav a:hover {
-      background-color: #ece8e2;
-      transform: translateY(-2px);
-    }
-
-    footer {
-      margin-top: 64px;
-      font-size: 0.85em;
-      color: #999;
-      text-align: center;
-    }
-  </style>
+  <!-- テーマファイル -->
+  <link id="theme" rel="stylesheet" href="style-watercolor.css">
 </head>
 
 <body>
+
+  <!-- テーマ切り替え -->
+  <div class="theme-switcher">
+    <button onclick="setTheme('style-watercolor.css')">水彩テーマ</button>
+    <button onclick="setTheme('style-mythic.css')">神話テーマ</button>
+    <button onclick="setTheme('style-dark.css')">夜の図書館</button>
+  </div>
 
   <header>
     <h1>人工インスピレーション</h1>
@@ -114,6 +43,12 @@
   <footer>
     <p>© targetter009.com – Artificial Inspiration</p>
   </footer>
+
+  <script>
+    function setTheme(file) {
+      document.getElementById('theme').href = file;
+    }
+  </script>
 
 </body>
 

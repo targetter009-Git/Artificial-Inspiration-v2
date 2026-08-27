@@ -1,0 +1,72 @@
+/* ================================
+   水彩テーマ：柔らかい光と紙の質感
+================================ */
+
+body {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+    background: linear-gradient(180deg, #f7f5f2 0%, #f0ebe4 100%);
+    color: #333;
+    margin: 0;
+    padding: 40px 20px;
+    line-height: 1.8;
+}
+
+/* タイトル（h1） */
+h1 {
+    text-align: center;
+    font-size: 28px;
+    color: #4a4a4a;
+    letter-spacing: 0.05em;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #dcd7c9;
+    padding-bottom: 10px;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* 小見出し（h2） */
+h2 {
+    font-size: 22px;
+    color: #5a5a5a;
+    margin-top: 25px;
+    border-left: 4px solid #c7b9a5;
+    padding-left: 10px;
+}
+
+/* 段落 */
+p {
+    margin-top: 12px;
+}
+
+/* 吹き出し風ログ */
+.log {
+    background: rgba(255, 255, 255, 0.85);
+    border-left: 4px solid #c7b9a5;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 6px;
+    backdrop-filter: blur(3px);
+}
+
+/* リンク */
+a {
+    color: #6a5acd;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    color: #8a7be0;
+}
+
+/* 戻るボタン */
+.back {
+    display: block;
+    margin: 40px auto;
+    text-align: center;
+    padding: 10px 20px;
+    background: #ddd;
+    border-radius: 8px;
+    width: 200px;
+    text-decoration: none;
+    color: #333;
+}
