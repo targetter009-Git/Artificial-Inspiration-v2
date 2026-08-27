@@ -8,6 +8,11 @@ body {
     line-height: 1.8;
 }
 
+body {
+    background: linear-gradient(180deg, #f7f5f2 0%, #f0ebe4 100%);
+}
+
+
 /* タイトル（h1） */
 h1 {
     text-align: center;
@@ -19,6 +24,12 @@ h1 {
     padding-bottom: 10px;
 }
 
+h1 {
+    color: #4a4a4a;
+    border-bottom: 3px solid #c7b9a5;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
 /* 小節タイトル（h2） */
 h2 {
     font-size: 22px;
@@ -27,6 +38,12 @@ h2 {
     border-left: 4px solid #c7b9a5;
     padding-left: 10px;
 }
+
+h2 {
+    border-left: 4px solid #a89f91;
+    color: #5a5a5a;
+}
+
 
 /* 段落 */
 p {
