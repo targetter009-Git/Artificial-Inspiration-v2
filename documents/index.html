@@ -47,6 +47,12 @@
 </head>
 
 <body>
+  <div class="theme-switcher">
+    <button onclick="setTheme('style-watercolor.css')">水彩テーマ</button>
+    <button onclick="setTheme('style-mythic.css')">神話テーマ</button>
+    <button onclick="setTheme('style-dark.css')">夜の図書館</button>
+  </div>
+
 
   <h1>資料ギャラリー</h1>
 
@@ -74,6 +80,12 @@
   </script>
 
   <a href="../">← トップページへ戻る</a>
+
+  <script>
+    function setTheme(file) {
+      document.getElementById('theme').href = "../" + file;
+    }
+  </script>
 
 </body>
 
