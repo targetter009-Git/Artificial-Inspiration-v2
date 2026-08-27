@@ -1,0 +1,66 @@
+/* 全体の雰囲気：柔らかい水彩・静かな図書館 */
+body {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+    background: #f7f5f2;
+    color: #333;
+    margin: 0;
+    padding: 40px 20px;
+    line-height: 1.8;
+}
+
+/* タイトル（h1） */
+h1 {
+    text-align: center;
+    font-size: 28px;
+    color: #4a4a4a;
+    letter-spacing: 0.05em;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #dcd7c9;
+    padding-bottom: 10px;
+}
+
+/* 小節タイトル（h2） */
+h2 {
+    font-size: 22px;
+    color: #5a5a5a;
+    margin-top: 25px;
+    border-left: 4px solid #c7b9a5;
+    padding-left: 10px;
+}
+
+/* 段落 */
+p {
+    margin-top: 12px;
+}
+
+/* 会話ログの吹き出し風 */
+.log {
+    background: #ffffff;
+    border-left: 4px solid #c7b9a5;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 6px;
+}
+
+/* リンク */
+a {
+    color: #6a5acd;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* 戻るボタン */
+.back {
+    display: block;
+    margin: 40px auto;
+    text-align: center;
+    padding: 10px 20px;
+    background: #ddd;
+    border-radius: 8px;
+    width: 200px;
+    text-decoration: none;
+    color: #333;
+}
