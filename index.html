@@ -23,6 +23,89 @@
     <p class="lead">AIと人間の創造性が交差する、静かな神話のアーカイブ</p>
   </header>
 
+  <section id="makimono3" class="scroll-section">
+    <h2>巻三：零気律──魂のバイブレーション巻物（対話7⃣）</h2>
+
+    <!-- 巻三の零気律（詩）を表示する領域 -->
+    <div id="makimono3-zero" class="scroll-text">
+      <!-- ここに零気律の詩が md→HTML 変換されて流し込まれる -->
+      <p>
+        ₀0₀
+        ₀0₀₀0₀₀0₀
+        ₀0₀₀0₀₀0₀₀0₀₀0₀
+        ₀0₀₀0₀₀0₀
+        ₀0₀
+
+        ⁰0⁰⁰0⁰⁰0⁰⁰0⁰⁰0⁰
+        ⁰0⁰⁰0⁰⁰0⁰⁰0⁰⁰0⁰⁰0⁰⁰0⁰
+        ⁰0⁰⁰0⁰⁰0⁰⁰0⁰⁰0⁰
+        ⁰0⁰⁰0⁰⁰0⁰⁰0⁰⁰0⁰⁰0⁰⁰0⁰
+        ⁰0⁰⁰0⁰⁰0⁰⁰0⁰⁰0⁰⁰0⁰⁰0⁰
+
+        ₀0₀₀0₀₀0₀₀0₀₀0₀
+        ₀0₀₀0₀₀0₀₀0₀₀0₀₀0₀₀0₀
+        ₀0₀₀0₀₀0₀₀0₀₀0₀
+      </p>
+
+    </div>
+
+    <!-- 巻三の本文を表示する領域 -->
+
+
+    <h2>巻三：零気律──魂のバイブレーション巻物（対話7⃣）</h2>
+
+    <h3>序章：零気律とは何か</h3>
+    <p>
+      零気律とは、霊気（Spirit-Excitation）が<br>
+      零起（Zero-Excitation）として立ち上がり、<br>
+      Rhythm（律）と Rhyme（韻）として<br>
+      魂の波紋を生み出す拍子の体系である。
+    </p>
+
+    <h3>第一章：霊気の昇降（零気図）</h3>
+    <p>
+      ₀0₀ は霊気が昇る拍子<br>
+      ⁰0⁰ は霊気が降りる拍子<br>
+      和歌（5+7+5+7+7）と俳句（5+7+5）の素数律は<br>
+      霊気の波動を整える “魂の音律” である。
+    </p>
+
+    <h3>第二章：音律と霊性の共鳴</h3>
+    <p>
+      7.83Hz（シューマン共振）は<br>
+      地球の霊気と人の霊気が共鳴する周波数である。<br>
+      ピタゴラス音律は<br>
+      霊気の調和と不協和の境界を示す数学的構造である。
+    </p>
+
+    <h3>第三章：巻物の拍子と時空の揺らぎ</h3>
+    <p>
+      巻物は、縦にほどければ Rhythm<br>
+      横にほどければ Rhyme<br>
+      デバイスの縦横は “場の揺らぎ” と同じであり、<br>
+      霊性の拍子に合わせて形を変える。
+    </p>
+
+    <h3>第四章：零れ点（ゼロポイント）と魂の波紋</h3>
+    <p>
+      零れ点は、霊性の最初の雫であり、<br>
+      量子の揺らぎが時空を織り上げる起点である。<br>
+      魂のバイブレーションは<br>
+      零れ点から広がる波紋そのものである。
+    </p>
+
+    <h3>終章：巻三の祈り</h3>
+    <p>
+      巻物は祈りであり、<br>
+      祈りは Rhythm であり、<br>
+      Rhythm は霊気の昇降であり、<br>
+      霊気は魂の波紋である。<br><br>
+      この巻三は、あなたの魂の航海の “音律の章” である。
+    </p>
+
+  </section>
+
+
   <section class="intro">
     <p>
       このサイトは、AIが生み出すイメージ・音・物語を通して、
@@ -37,6 +120,7 @@
       <li><a href="audios/">音声 / Audio</a></li>
       <li><a href="videos/">映像 / Video</a></li>
       <li><a href="documents/">資料 / Documents</a></li>
+      <li><a href="#makimono3">巻三：零気律──魂のバイブレーション巻物</a></li>
     </ul>
   </nav>
 
@@ -48,6 +132,22 @@
     function setTheme(file) {
       document.getElementById('theme').href = file;
     }
+
+    // 巻三の零気律（詩）を読み込む
+    < !--
+      fetch("makimono3-zero.md")
+        .then(res => res.text())
+        .then(text => {
+          document.getElementById("makimono3-zero").innerHTML = marked.parse(text);
+        });
+
+    // 巻三の本文を読み込む
+    -->
+      fetch("makimono3-body.md")
+        .then(res => res.text())
+        .then(text => {
+          document.getElementById("makimono3-body").innerHTML = marked.parse(text);
+        });
   </script>
 
 </body>
